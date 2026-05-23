@@ -1,22 +1,95 @@
-[![How-All-Bot](https://telegra.ph/file/9143e55d0dc9d27d587fc.jpg "BlueMoon")](https://github.com/sylviorus/bluemoonvampire "BlueMoon")
+# How All Bot [ARCHIVED]
 
-# How All Bot
-<b>A Pyrogram Bot Based On @HowAllBot Built With Love ❣️ Powered By @Aasf_Cyberking ✨🥀 <b/>
+<p align="center">
+  <img src="https://telegra.ph/file/9143e55d0dc9d27d587fc.jpg" width="300">
+</p>
 
-[![forthebadge made-with-love](http://ForTheBadge.com/images/badges/built-with-love.svg)](https://telegram.me/AASF_CYBERKING)
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-ARCHIVED-red?style=for-the-badge">
+</p>
 
-# Credits
-Thank you for contributing with me in this Project:
+<p align="center">
+  A fun inline Telegram bot built with Pyrogram.<br>
+  Inspired by the classic <a href="https://t.me/HowAllBot">@HowAllBot</a> experience and expanded with custom features.
+</p>
 
-+ [Aasf](https://github.com/AASFCYBERKING) : OWNER | DEV 
-+ [H0daka](https://github.com/h0daka) : DEV | RANDOM CODE
-+ [AuraMoon55](https://github.com/AuraMoon55) : DEV | RANDOM CODE
-+ [Rajkumar](https://github.com/Awesome-RJ) : BASE CODE
-+ [Pokurt](https://github.com/pokurt) : BASE CODE 
+---
 
-Well, Feel free to open pull requests should any be missing.
-## Available on Telegram [@How_All_Bot](https://t.me/How_All_Bot)
-## ✨ Easy To Deploy ✨
-The easiest way to deploy this Bot
+## 📖 About
 
-<p align="center"><a href="https://heroku.com/deploy?template=https://github.com/Team-Aasf/How-All-Bot"> <img src="https://img.shields.io/badge/Deploy%20To%20Heroku-black?style=for-the-badge&logo=heroku" width="220" height="38.45"/></a></p>
+How All Bot was one of my older experimental Telegram bot projects created during my early open-source and Pyrogram development journey.
+
+The project was originally built as a recreation/inspired version of the famous Telegram inline bot:
+
+* `@HowAllBot`
+
+with additional custom features and inline responses added over time.
+
+Some parts of this project were also created for testing ideas, learning inline mode, and client/community requests during that period.
+
+---
+
+## ✨ Features
+
+* ⚡ Inline Mode Support
+* 🎲 Random Percentage Generators
+* 🤖 Pyrogram Based
+* 📤 Shareable Inline Results
+* 🎭 Fun Community Features
+* 🔄 Quick Inline Responses
+
+---
+
+## 🚀 Usage
+
+Type the following in any Telegram chat:
+
+```text id="tm2s4x"
+@How_All_Bot
+```
+
+Then choose one of the available inline options.
+
+---
+
+## 🛠️ Tech Stack
+
+* Python
+* Pyrogram
+* Telegram Bot API
+
+---
+
+## 🌐 Repository
+
+```bash id="o5u8n9"
+git clone https://github.com/MKishoreDev/How-All-Bot
+```
+
+---
+
+## 👨‍💻 Credits
+
+* Aasf / MKishoreDev — Owner & Developer
+* H0daka — Contributions
+* AuraMoon55 — Contributions
+* Awesome-RJ — Base References
+* Pokurt — Base References
+
+---
+
+## ⚠️ Archive Notice
+
+This repository is preserved as an old legacy project from my early development era.
+
+The project is no longer actively maintained and exists mainly for:
+
+* archival purposes
+* open-source history
+* educational reference
+
+---
+
+<p align="center">
+  Thanks to everyone who used these old Telegram projects over the years ✨
+</p>
